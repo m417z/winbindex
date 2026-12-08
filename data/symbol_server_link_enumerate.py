@@ -54,7 +54,8 @@ def test_symbol_server_urls(session: requests.Session, urls):
     TIMEOUT = 10
 
     def load_url(url, timeout):
-        ans = session.head(url, timeout=timeout)
+        # The server only allows GET, some edges reject HEAD with 405.
+        ans = session.get(url, timeout=timeout, allow_redirects=False)
         return ans.status_code, url
 
     valid_urls = []
