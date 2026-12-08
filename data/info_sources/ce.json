@@ -1176,7 +1176,7 @@
 "f7027a999a3de593a2e8a2ed78a13c3f554e5cfd361081ef158a252b7d00d60e": "file"
 },
 "microsoft.windows.update.automaticappupdater.csp.dll": {
-"b8fe92dc9ddfbc17ac9856efa8ca6dc3f132bd3c5c56dfc367e6e8896dd2ea2c": "pe"
+"b8fe92dc9ddfbc17ac9856efa8ca6dc3f132bd3c5c56dfc367e6e8896dd2ea2c": "vt"
 },
 "mip_clienttelemetry.dll": {
 "13cea6cea965124f95f0a9d402652d8872716090594f0ef53d43f9d5d5a4507f": "file"
