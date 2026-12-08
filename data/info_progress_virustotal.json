@@ -4,6 +4,18 @@
 "pending": {},
 "retry": [
 [
+"basicdisplay.sys",
+"dbf6767ee843fbdd5e20cd854083ed36a7df1d4d1486a3055cc3f33f797586cb"
+],
+[
+"directxdatabaseupdater.exe",
+"332b2da9e0580a6e5955a0ee6c86954dd809579ca8090b244973441ce65923b2"
+],
+[
+"flpydisk.sys",
+"118159d84eb5982a135ba5d3a99f2c85ca428661f7c620a4d0a1ec8242d8c128"
+],
+[
 "microsoft.ceres.docparsing.formathandlers.common.jpeginterop.dll",
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
 ],
@@ -14,13 +26,11 @@
 [
 "wdssdc.dll",
 "70f33fe9c9457ab51b03d13fabf41664013595cfb92c4d89a71688ba0c285568"
+],
+[
+"windows.system.winmd",
+"ab399443747645555be4afb7be08649cade07536a92451fff4c041c9f971a48f"
 ]
 ],
-"updates": [
-"KB5134786",
-"KB5134640",
-"KB5134642",
-"KB5135566",
-"KB5135564"
-]
+"updates": null
 }
