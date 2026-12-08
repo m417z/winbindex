@@ -1618,6 +1618,16 @@
             "releaseDate": "2026-10-26",
             "releaseVersion": "26300.9725",
             "updateUrl": "https://support.microsoft.com/help/5134133"
+        },
+        "KB5135566": {
+            "heading": "December 8, 2026\u2014KB5135566 (OS Builds 26300.10248, 26200.10248 and 26100.10248)",
+            "otherWindowsVersions": [
+                "11-25H2",
+                "11-26H2"
+            ],
+            "releaseDate": "2026-12-08",
+            "releaseVersion": "26300.10248",
+            "updateUrl": "https://support.microsoft.com/help/5135566"
         }
     },
     "11-25H2": {
@@ -1772,6 +1782,12 @@
             "releaseDate": "2026-10-26",
             "releaseVersion": "28000.3237",
             "updateUrl": "https://support.microsoft.com/help/5134134"
+        },
+        "KB5135564": {
+            "heading": "December 8, 2026\u2014KB5135564 (OS Build 28000.3779)",
+            "releaseDate": "2026-12-08",
+            "releaseVersion": "28000.3779",
+            "updateUrl": "https://support.microsoft.com/help/5135564"
         }
     },
     "1507": {
@@ -4065,6 +4081,12 @@
             "releaseDate": "2026-10-26",
             "releaseVersion": "14393.9615",
             "updateUrl": "https://support.microsoft.com/help/5134123"
+        },
+        "KB5134786": {
+            "heading": "December 8, 2026\u2014KB5134786 (OS Build 14393.9782)",
+            "releaseDate": "2026-12-08",
+            "releaseVersion": "14393.9782",
+            "updateUrl": "https://support.microsoft.com/help/5134786"
         }
     },
     "1703": {
@@ -6634,6 +6656,12 @@
             "releaseVersion": "17763.9378",
             "updateUrl": "https://support.microsoft.com/help/5134124"
         },
+        "KB5134640": {
+            "heading": "December 8, 2026\u2014KB5134640 (OS Build 17763.9623)",
+            "releaseDate": "2026-12-08",
+            "releaseVersion": "17763.9623",
+            "updateUrl": "https://support.microsoft.com/help/5134640"
+        },
         "KB5136490": {
             "heading": "November 13, 2026\u2014KB5136490 (OS Build 17763.9488) Out-of-band",
             "releaseDate": "2026-11-13",
@@ -8346,6 +8374,15 @@
             "releaseDate": "2026-10-26",
             "releaseVersion": "19045.7811",
             "updateUrl": "https://support.microsoft.com/help/5134125"
+        },
+        "KB5134642": {
+            "heading": "December 08, 2026\u2014KB5134642 (OS Builds 19045.7940 and 19044.7940)",
+            "otherWindowsVersions": [
+                "22H2"
+            ],
+            "releaseDate": "2026-12-08",
+            "releaseVersion": "19045.7940",
+            "updateUrl": "https://support.microsoft.com/help/5134642"
         },
         "KB5136493": {
             "heading": "November 13, 2026\u2014KB5136493 (OS Builds 19045.7850 and 19044.7850) Out-of-band",
