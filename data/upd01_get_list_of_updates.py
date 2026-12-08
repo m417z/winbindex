@@ -117,18 +117,24 @@ def consolidate_overlapping_updates(updates):
             del updates[windows_version]
 
 
-def get_updates_from_microsoft_support_for_version(windows_major_version, url):
+def get_url_with_retries(url):
+    started_time = time.time()
     while True:
         try:
-            request = requests.get(url)
-            request.raise_for_status()
-            break
+            response = requests.get(url)
+            response.raise_for_status()
+            return response
         except Exception as e:
+            not_found = isinstance(e, requests.HTTPError) and e.response is not None and e.response.status_code == 404
+            if not_found or time.time() - started_time > 60 * 30:
+                raise
             print(f'Failed to get {url}, retrying...')
             print(f'       {e}')
             time.sleep(10)
 
-    html = request.text
+
+def get_updates_from_microsoft_support_for_version(windows_major_version, url):
+    html = get_url_with_retries(url).text
 
     navigation_p = (
         r'<div [^>]*\bid="learnRenderLeftNav"[^>]*>'
@@ -304,17 +310,7 @@ def get_updates_from_microsoft_support():
 
 
 def get_updates_from_release_health_for_version(windows_major_version, url):
-    while True:
-        try:
-            request = requests.get(url)
-            request.raise_for_status()
-            break
-        except Exception as e:
-            print(f'Failed to get {url}, retrying...')
-            print(f'       {e}')
-            time.sleep(10)
-
-    html = request.text
+    html = get_url_with_retries(url).text
 
     target_subtitle = f'<h2 id="windows-{windows_major_version}-release-history">Windows {windows_major_version} release history</h2>'
     index = html.find(target_subtitle)
