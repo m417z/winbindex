@@ -6,6 +6,59 @@ import re
 
 import config
 
+# Updates which are missing from the sidebar of the update history pages.
+# Key: Windows version, value: update KB to (release date, OS build, heading).
+unlisted_updates = {
+    '1507': {
+        'KB4601331': ('2021-02-09', '10240.18842', 'February 9, 2021-KB4601331 (OS Build 10240.18842)'),
+    },
+    '1709': {
+        # Windows 10 Mobile.
+        'KB4052314': ('2017-11-14', '15254.12', 'November 14, 2017&#x2014;KB4052314 (OS Build 15254.12)'),
+        'KB4056342': ('2017-12-12', '15254.124', 'December 12, 2017&#x2014;KB4056342 Update for Windows 10 Mobile (OS Build 15254.124)'),
+        'KB4073117': ('2018-01-05', '15254.158', 'January 5, 2018&#x2014;KB4073117 (OS Build 15254.158)'),
+        'KB4077675': ('2018-02-14', '15254.248', 'February 14, 2018&#x2014;KB4077675 (OS Build 15254.248)'),
+        'KB4090912': ('2018-03-15', '15254.313', 'March 15, 2018&#x2014;KB4090912 Update for Windows 10 Mobile (OS Build 15254.313)'),
+        'KB4099572': ('2018-04-10', '15254.369', 'April 10, 2018&#x2014;KB4099572 Update for Windows 10 Mobile (OS Build 15254.369)'),
+        'KB4134196': ('2018-05-08', '15254.401', 'May 8, 2018&#x2014;KB4134196 Update for Windows 10 Mobile (OS Build 15254.401)'),
+        'KB4316692': ('2018-06-12', '15254.489', 'June 12, 2018&#x2014;KB4316692 Update for Windows 10 Mobile (OS Build 15254.489)'),
+        'KB4341235': ('2018-07-10', '15254.490', 'July 10, 2018&#x2014;KB4341235 Update for Windows 10 Mobile (OS Build 15254.490)'),
+        'KB4346644': ('2018-08-14', '15254.527', 'August 14, 2018&#x2014;KB4346644 Update for Windows 10 Mobile (OS Build 15254.527)'),
+        'KB4459082': ('2018-09-11', '15254.530', 'September 11, 2018&#x2014;KB4459082 Update for Windows 10 Mobile (OS Build 15254.530)'),
+        'KB4464853': ('2018-10-09', '15254.538', 'October 9, 2018&#x2014;KB4464853 Update for Windows 10 Mobile (OS Build 15254.538)'),
+        'KB4469220': ('2018-11-13', '15254.541', 'November 13, 2018&#x2014;KB4469220 Update for Windows 10 Mobile (OS Build 15254.541)'),
+        'KB4478936': ('2018-12-11', '15254.544', 'December 11, 2018&#x2014;KB4478936 Update for Windows 10 Mobile (OS Build 15254.544)'),
+        'KB4483203': ('2019-01-08', '15254.547', 'January 8, 2019&#x2014;KB4483203 Update for Windows 10 Mobile (OS Build 15254.547)'),
+        'KB4487695': ('2019-02-12', '15254.552', 'February 12, 2019&#x2014;KB4487695 Update for Windows 10 Mobile (OS Build 15254.552)'),
+        'KB4491736': ('2019-03-12', '15254.556', 'March 12, 2019&#x2014;KB4491736 Update for Windows 10 Mobile (OS Build 15254.556)'),
+        'KB4495357': ('2019-04-09', '15254.562', 'April 9, 2019&#x2014;KB4495357 Update for Windows 10 Mobile (OS Build 15254.562)'),
+        'KB4500154': ('2019-05-14', '15254.566', 'May 14, 2019&#x2014;KB4500154 Update for Windows 10 Mobile (OS Build 15254.566)'),
+        'KB4505390': ('2019-06-11', '15254.572', 'June 11, 2019&#x2014;KB4505390 Update for Windows 10 Mobile (OS Build 15254.572)'),
+        'KB4509104': ('2019-07-09', '15254.575', 'July 9, 2019&#x2014;KB4509104 Update for Windows 10 Mobile (OS Build 15254.575)'),
+        'KB4513172': ('2019-08-13', '15254.582', 'August 13, 2019&#x2014;KB4513172 Update for Windows 10 Mobile (OS Build 15254.582)'),
+        'KB4518514': ('2019-09-10', '15254.587', 'September 10, 2019&#x2014;KB4518514 Update for Windows 10 Mobile (OS Build 15254.587)'),
+        'KB4522809': ('2019-10-08', '15254.590', 'October 8, 2019&#x2014;KB4522809 Update for Windows 10 Mobile (OS Build 15254.590)'),
+        'KB4522811': ('2019-11-12', '15254.597', 'November 12, 2019&#x2014;KB4522811 Update for Windows 10 Mobile (OS Build 15254.597)'),
+        'KB4522812': ('2019-12-10', '15254.600', 'December 10, 2019&#x2014;KB4522812 Update for Windows 10 Mobile (OS Build 15254.600)'),
+        'KB4535289': ('2020-01-14', '15254.603', 'January 14, 2020&#x2014;KB4535289 Update for Windows 10 Mobile (OS Build 15254.603)'),
+    },
+    '1803': {
+        'KB4601354': ('2021-02-09', '17134.2026', 'February 9, 2021&#x2014;KB4601354 (OS Build 17134.2026)'),
+    },
+    '1809': {
+        'KB4601345': ('2021-02-09', '17763.1757', 'February 9, 2021&#x2014;KB4601345 (OS Build 17763.1757)'),
+    },
+    '2004': {
+        'KB4601319': ('2021-02-09', '19041.804', 'February 9, 2021&#x2014;KB4601319 (OS Builds 19041.804 and 19042.804)'),
+    },
+    '20H2': {
+        'KB4601319': ('2021-02-09', '19041.804', 'February 9, 2021&#x2014;KB4601319 (OS Builds 19041.804 and 19042.804)'),
+    },
+    '11-22H2': {
+        'KB5019311': ('2022-09-27', '22621.525', 'September 27, 2022&#x2014;KB5019311 (OS Build 22621.525) Out-of-band'),
+    },
+}
+
 
 def consolidate_overlapping_updates(updates):
     seen_kbs = {}
@@ -213,21 +266,14 @@ def get_updates_from_microsoft_support_for_version(windows_major_version, url):
 
         assert all(x in windows_version_update_urls for x in windows_update_urls_to_skip.get(windows_version, {}).values())
 
-        # A temporary fix for missing entries in the Microsoft website's sidebar.
-        if windows_version == '1709' and 'KB4341235' not in windows_version_updates:
-            windows_version_updates['KB4341235'] = {
-                "heading": "July 10, 2018&#x2014;KB4341235 Update for Windows 10 Mobile (OS Build 15254.490)",
-                "releaseDate": "2018-07-10",
-                "releaseVersion": "15254.490",
-                "updateUrl": "https://support.microsoft.com/help/4341235"
-            }
-        elif windows_version == '11-22H2' and 'KB5019311' not in windows_version_updates:
-            windows_version_updates['KB5019311'] = {
-                "heading": "September 27, 2022&#x2014;KB5019311 (OS Build 22621.525) Out-of-band",
-                "releaseDate": "2022-09-27",
-                "releaseVersion": "22621.525",
-                "updateUrl": "https://support.microsoft.com/help/5019311"
-            }
+        for update_kb, (release_date, os_build, heading) in unlisted_updates.get(windows_version, {}).items():
+            if update_kb not in windows_version_updates:
+                windows_version_updates[update_kb] = {
+                    'updateUrl': 'https://support.microsoft.com/help/' + update_kb.removeprefix('KB'),
+                    'releaseDate': release_date,
+                    'releaseVersion': os_build,
+                    'heading': heading
+                }
 
         all_updates[windows_version] = windows_version_updates
 
