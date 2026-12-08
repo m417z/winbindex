@@ -1087,6 +1087,11 @@
             "releaseVersion": "22631.7654",
             "updateUrl": "https://support.microsoft.com/help/5134130"
         },
+        "KB5134650": {
+            "releaseDate": "2026-12-08",
+            "releaseVersion": "22631.7783",
+            "updateUrl": "https://support.microsoft.com/help/5134650"
+        },
         "KB5136483": {
             "heading": "November 13, 2026\u2014KB5136483 (OS Build 22631.7714) Out-of-band",
             "releaseDate": "2026-11-13",
