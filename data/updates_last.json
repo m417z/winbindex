@@ -1628,6 +1628,16 @@
             "releaseDate": "2026-12-08",
             "releaseVersion": "26300.10248",
             "updateUrl": "https://support.microsoft.com/help/5135566"
+        },
+        "KB5143579": {
+            "heading": "December 10, 2026\u2014KB5143579 (OS Builds 26300.10251, 26200.10251 and 26100.10251) Out-of-band",
+            "otherWindowsVersions": [
+                "11-25H2",
+                "11-26H2"
+            ],
+            "releaseDate": "2026-12-10",
+            "releaseVersion": "26300.10251",
+            "updateUrl": "https://support.microsoft.com/help/5143579"
         }
     },
     "11-25H2": {
@@ -1788,6 +1798,12 @@
             "releaseDate": "2026-12-08",
             "releaseVersion": "28000.3779",
             "updateUrl": "https://support.microsoft.com/help/5135564"
+        },
+        "KB5143578": {
+            "heading": "December 10, 2026\u2014KB5143578 (OS Build 28000.3782) Out-of-band",
+            "releaseDate": "2026-12-10",
+            "releaseVersion": "28000.3782",
+            "updateUrl": "https://support.microsoft.com/help/5143578"
         }
     },
     "1507": {
@@ -4087,6 +4103,12 @@
             "releaseDate": "2026-12-08",
             "releaseVersion": "14393.9782",
             "updateUrl": "https://support.microsoft.com/help/5134786"
+        },
+        "KB5143581": {
+            "heading": "December 10, 2026\u2014KB5143581 (OS Build 14393.9784) Out-of-band",
+            "releaseDate": "2026-12-10",
+            "releaseVersion": "14393.9784",
+            "updateUrl": "https://support.microsoft.com/help/5143581"
         }
     },
     "1703": {
@@ -6667,6 +6689,12 @@
             "releaseDate": "2026-11-13",
             "releaseVersion": "17763.9488",
             "updateUrl": "https://support.microsoft.com/help/5136490"
+        },
+        "KB5143582": {
+            "heading": "December 10, 2026\u2014KB5143582 (OS Build 17763.9625) Out-of-band",
+            "releaseDate": "2026-12-10",
+            "releaseVersion": "17763.9625",
+            "updateUrl": "https://support.microsoft.com/help/5143582"
         }
     },
     "1903": {
@@ -8392,6 +8420,15 @@
             "releaseDate": "2026-11-13",
             "releaseVersion": "19045.7850",
             "updateUrl": "https://support.microsoft.com/help/5136493"
+        },
+        "KB5143583": {
+            "heading": "December 10, 2026\u2014KB5143583 (OS Builds 19045.7943 and 19044.7943) Out-of-band",
+            "otherWindowsVersions": [
+                "22H2"
+            ],
+            "releaseDate": "2026-12-10",
+            "releaseVersion": "19045.7943",
+            "updateUrl": "https://support.microsoft.com/help/5143583"
         }
     },
     "22H2": {
