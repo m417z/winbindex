@@ -1,4 +1,10 @@
 {
-"next": null,
-"updates": []
+"next": [
+"vmfirmwarehcl.dll",
+"818df8deb732f863ce1f45362ed15b05d92aac77ab1749230e4dfe872d70a557"
+],
+"updates": [
+"KB5143899",
+"KB5143901"
+]
 }
