@@ -1638,6 +1638,16 @@
             "releaseDate": "2026-12-10",
             "releaseVersion": "26300.10251",
             "updateUrl": "https://support.microsoft.com/help/5143579"
+        },
+        "KB5143899": {
+            "heading": "December 11, 2026\u2014KB5143899 (OS Builds 26300.10253, 26200.10253 and 26100.10253) Out-of-band",
+            "otherWindowsVersions": [
+                "11-25H2",
+                "11-26H2"
+            ],
+            "releaseDate": "2026-12-11",
+            "releaseVersion": "26300.10253",
+            "updateUrl": "https://support.microsoft.com/help/5143899"
         }
     },
     "11-25H2": {
@@ -1804,6 +1814,12 @@
             "releaseDate": "2026-12-10",
             "releaseVersion": "28000.3782",
             "updateUrl": "https://support.microsoft.com/help/5143578"
+        },
+        "KB5143901": {
+            "heading": "December 11, 2026\u2014KB5143901 (OS Build 28000.3784) Out-of-band",
+            "releaseDate": "2026-12-11",
+            "releaseVersion": "28000.3784",
+            "updateUrl": "https://support.microsoft.com/help/5143901"
         }
     },
     "1507": {
