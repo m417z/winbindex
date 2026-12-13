@@ -27,23 +27,19 @@ jobs:
           echo ./gh-pages/data > data/.out_path_override
       - name: Squash old commits
         run: ./data/maintenance_squash_old_commits.sh data/gh-pages "30 days ago"
-      - name: Push squashed repo gradually with temporary sliding tags
-        run: |
-          cd data/gh-pages
-          for i in $(git rev-list --reverse HEAD); do
-            echo "Pushing $i"
-            git tag "_temp_tag_for_squash_$i" "$i"
-            git push origin tag "_temp_tag_for_squash_$i"
-          done
       - name: Push squashed repo
-        run: git -C data/gh-pages push --force-with-lease
-      - name: Remove temporary sliding tags
         run: |
           cd data/gh-pages
-          for i in $(git rev-list --reverse HEAD); do
-            git tag -d "_temp_tag_for_squash_$i"
-            git push origin -d "_temp_tag_for_squash_$i"
-          done
+          if ! git merge-base --is-ancestor HEAD origin/gh-pages; then
+            # The rewritten commits have the same trees as the last original commits. A temporary merge of both lets
+            # git see these trees as present on the remote, so that only commit objects are pushed.
+            orig=$(git rev-list --first-parent -n "$(git rev-list --count HEAD)" origin/gh-pages)
+            merge=$(git -c user.name="github-actions[bot]" -c user.email="github-actions[bot]@users.noreply.github.com" \
+              commit-tree $(printf -- '-p %s ' HEAD $orig) -m "Temporary merge for squash" "HEAD^{tree}")
+            git push origin "$merge:refs/tags/_temp_tag_for_squash_$merge"
+            git push --force-with-lease
+            git push origin -d "_temp_tag_for_squash_$merge"
+          fi
   update_updateinfo:
     runs-on: ubuntu-latest
     needs: squash
