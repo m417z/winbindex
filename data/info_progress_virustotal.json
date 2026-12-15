@@ -1,14 +1,23 @@
 {
-"next": [
-"offlinesam.dll",
-"b8d54d74235e7e6e2e4894fd5cde9c15b891979435cd3f54d3f712c08c382192"
-],
+"next": null,
 "next_updates": null,
 "pending": {},
 "retry": [
 [
 "microsoft.ceres.docparsing.formathandlers.common.jpeginterop.dll",
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
+],
+[
+"photoscreensaver.scr",
+"178abac5dec5fd1f32b1593c577c7ad553ab7f898bef3ec1bf83a2eea8b1dd8c"
+],
+[
+"powrprof.dll",
+"79ea4ea629770f55ebfe79f2ee29826091a848cdae7b4987199d9dd4165d4b9d"
+],
+[
+"smartscreenps.dll",
+"6ee90c39d2fde5d76bde92275f84e77a2500e5cfdf10da84d75773d5b5c89476"
 ],
 [
 "terminpt.sys",
@@ -19,8 +28,8 @@
 "73b363065d4adec533f5a56ed87135a8c3fb082669c7cf054212dc44a039db79"
 ],
 [
-"vhdmp.sys",
-"0cb16be8d90a9e1e9946f122dc35582f9ffe3fd6bd6183094392477e4fb5c68d"
+"unires.dll",
+"4df98a488c4813bbd74529ce041060473feffafac21f5db93a78af71a67bd996"
 ],
 [
 "wdssdc.dll",
@@ -29,14 +38,6 @@
 [
 "wdssdc.dll",
 "70f33fe9c9457ab51b03d13fabf41664013595cfb92c4d89a71688ba0c285568"
-],
-[
-"win32kfull.sys",
-"68b95566055abdb28cc390c563d622ff7ae04f133631be0f3586874aa6e2125d"
-],
-[
-"wpdbusenum.dll",
-"1e4a9404002ea67a25ad23e42e156867151702f1c7e6838e138c99e6cd5ccb12"
 ]
 ],
 "updates": null
