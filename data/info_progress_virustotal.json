@@ -4,24 +4,8 @@
 "pending": {},
 "retry": [
 [
-"csamsp.dll",
-"07004828652f6795c342382df77cce5bd22dda923093b83fe13a1f57a55419ba"
-],
-[
-"fxstiff.dll",
-"73bab24fa9b6b8aba850abc67185885b0a0b9d27f1eba8d224cc99071a808e15"
-],
-[
 "microsoft.ceres.docparsing.formathandlers.common.jpeginterop.dll",
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
-],
-[
-"microsoft.updateservices.webservices.apiremoting.dll",
-"9938278e049aba323c90a7dbe58bc41eecbfda81df0e8afc14f0c4d5626a54e4"
-],
-[
-"terminpt.sys",
-"67b2da7014af49b57730c1f302d22e17a393b0d2af9911f69fca2dd3334365f7"
 ],
 [
 "wdssdc.dll",
