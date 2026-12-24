@@ -2753,7 +2753,7 @@
 "fb7cebc9acda31b94e8267ddc0a61122ef92b2d973b53dd64e7651bc439c98ca": "vt"
 },
 "settingshandlers_security.dll": {
-"a42ab27a93201bb5d987b276d607a8956b5ae6bd4c159ac5fb6965c1c4db6bf5": "pe",
+"a42ab27a93201bb5d987b276d607a8956b5ae6bd4c159ac5fb6965c1c4db6bf5": "vt",
 "b0203d74a11e3a349769cfa01909d0a7df106126af07a45494d7645ac2275038": "vt"
 },
 "smisconfigprov.dll": {
