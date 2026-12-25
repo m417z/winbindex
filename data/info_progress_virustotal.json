@@ -4,24 +4,16 @@
 "pending": {},
 "retry": [
 [
-"authfwsnapin.resources.dll",
-"41d64fc2ac77736a53bea630e76a4fc76d66a271b0404b6f6140fd9864bc1b6b"
-],
-[
-"authfwwizfwk.resources.dll",
-"18ffc5f7ae8bfe9f65d7de4186ad976ac64bf4289199141222682edea5a68494"
-],
-[
-"barcodescannerprotocolprovider.dll",
-"e46ad2e0fbf2fd85d811552f5e6f019573b09f7b14a96701f7b98aeb6a0af193"
-],
-[
 "microsoft.ceres.docparsing.formathandlers.common.jpeginterop.dll",
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
 ],
 [
 "smss.exe",
 "11e817538688396b195b74c4f586a8b179276f5f0f0bf08bc26bb21e55cfb81d"
+],
+[
+"tokenbroker.dll",
+"5b198e6bfc56362c4b0cecad3f3fe42f95df6a1a0fce843a68c7f2d7e8c24e13"
 ],
 [
 "wdssdc.dll",
